@@ -10,22 +10,22 @@ Explore my hands-on projects across **Governance, Risk, and Compliance (GRC)**, 
 
 - **[Project Aegis-AI: Enterprise AI Governance, Dual-Vendor TPRM & ISO 27001 Audit Lifecycle 🛡️🤖](https://github.com/joshcybertest/vulnerability-management-program)**
 
-*End-to-end GRC simulation covering AI risk governance, third-party vendor risk assessments, and ISO/IEC 27001 compliance documentation.*
+&emsp *End-to-end GRC simulation covering AI risk governance, third-party vendor risk assessments, and ISO/IEC 27001 compliance documentation.*
 
 ## ⚠️ Vulnerability Management Projects
 
 - **[Vulnerability Management Program Implementation](https://github.com/joshcybertest/vulnerability-management-program)**
 
-*Designed a structured vulnerability lifecycle workflow—from asset discovery and risk prioritization to remediation tracking and SLA enforcement.*
+&emsp *Designed a structured vulnerability lifecycle workflow—from asset discovery and risk prioritization to remediation tracking and SLA enforcement.*
 - **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
 
-*Authored repeatable remediation scripts and command-line playbooks to standardize system hardening and patch deployment across endpoints.*
+&emsp *Authored repeatable remediation scripts and command-line playbooks to standardize system hardening and patch deployment across endpoints.*
 
 ## 🛡️ Threat Hunting and Security Operations
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joshmadakor0/threat-hunting-scenario-tor)**
 
-*Executed a hypothesis-driven threat hunt to detect unauthorized anonymization traffic, documenting IOCs, telemetry queries, and incident escalation steps.*
+&emsp *Executed a hypothesis-driven threat hunt to detect unauthorized anonymization traffic, documenting IOCs, telemetry queries, and incident escalation steps.*
 
 <hr/>
 
