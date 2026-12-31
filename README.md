@@ -14,7 +14,7 @@ Explore my hands-on projects across **Governance, Risk, and Compliance (GRC)**, 
 
 ## ⚠️ Vulnerability Management Projects
 
-- **[Vulnerability Management Program Implementation](https://github.com/joshcybertest/vulnerability-management-program)**
+- **[Vulnerability Management Program Implementation](https://github.com/anndaviscyber/vulnerability-management-program)**
 
   *Designed a structured vulnerability lifecycle workflow—from asset discovery and risk prioritization to remediation tracking and SLA enforcement.*
 - **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
