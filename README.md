@@ -1,4 +1,4 @@
-# Hi, I'm <a href="https://linkedin.com/in/ann-davis-527396210/">Ann Davis</a>! Welcome to my Project Portfolio 🔐
+# Hi, I'm <a href="https://linkedin.com/in/ann-davis-527396210/">Ann Davis</a>! Welcome to My Project Portfolio 🔐
 ## Network Operations Technical Writer and Cybersecurity Professional
 
 I bridge the gap between complex network operations and actionable security. With 6+ years of experience translating technical systems into clear documentation and enterprise runbooks—backed by CompTIA Network+ and Security+ certifications—I focus on Governance, Risk, and Compliance (GRC), vulnerability management, and threat detection through hands-on projects. Explore my repositories below to see how I turn security frameworks and operational processes into repeatable, documented solutions.
