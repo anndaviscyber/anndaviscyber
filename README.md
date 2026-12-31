@@ -1,25 +1,31 @@
 # Hi, I'm <a href="https://linkedin.com/in/ann-davis-527396210/">Ann Davis</a>! Welcome to My Project Portfolio
 ## Network Operations Technical Writer and Cybersecurity Professional
 
-I bridge the gap between complex network operations and actionable security. With 6+ years of experience translating technical systems into clear documentation and enterprise runbooks—backed by CompTIA Network+ and Security+ certifications—I focus on Governance, Risk, and Compliance (GRC), vulnerability management, and threat detection through hands-on projects. Explore my repositories below to see how I turn security frameworks and operational processes into repeatable, documented solutions.
+I bridge the gap between complex network operations and actionable security. With **6+ years of experience** translating technical systems into clear documentation and enterprise runbooks, I turn security frameworks and operational processes into repeatable, audit-ready solutions.
+
+Explore my hands-on projects across **Governance, Risk, and Compliance (GRC)**, **Vulnerability Management**, and **Threat Detection** below.
 
 
 ## 🔐 Governance, Risk, and Compliance Projects
 
 - **[Project Aegis-AI: Enterprise AI Governance, Dual-Vendor TPRM & ISO 27001 Audit Lifecycle 🛡️🤖](https://github.com/joshcybertest/vulnerability-management-program)**
+*End-to-end GRC simulation covering AI risk governance, third-party vendor risk assessments, and ISO/IEC 27001 compliance documentation.*
 
 ## ⚠️ Vulnerability Management Projects
 
 - **[Vulnerability Management Program Implementation](https://github.com/joshcybertest/vulnerability-management-program)**
+*Designed a structured vulnerability lifecycle workflow—from asset discovery and risk prioritization to remediation tracking and SLA enforcement.*
 - **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
+*Authored repeatable remediation scripts and command-line playbooks to standardize system hardening and patch deployment across endpoints.*
 
-## 🚨 Threat Hunting and Security Operations
+## 🛡️ Threat Hunting and Security Operations
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joshmadakor0/threat-hunting-scenario-tor)**
+*Executed a hypothesis-driven threat hunt to detect unauthorized anonymization traffic, documenting IOCs, telemetry queries, and incident escalation steps.*
 
 <hr/>
 
-## 🤳 Connect With Me
+## 🤝 Connect With Me
 
 [<img align="left" alt="___________ | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
 [<img align="left" alt="___________ | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
