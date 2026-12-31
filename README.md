@@ -8,11 +8,11 @@ Explore my hands-on projects across **Governance, Risk, and Compliance (GRC)**, 
 
 ## 🔐 Governance, Risk, and Compliance Projects
 
-- **[Project Aegis-AI: Enterprise AI Governance, Dual-Vendor TPRM & ISO 27001 Audit Lifecycle 🛡️🤖](https://github.com/joshcybertest/vulnerability-management-program)** *(In Progress)*
+- **[Project Aegis-AI: Enterprise AI Governance, Dual-Vendor TPRM & ISO 27001 Audit Lifecycle](https://github.com/joshcybertest/vulnerability-management-program)** *(In Progress)*
 
   *End-to-end GRC simulation covering AI risk governance, third-party vendor risk assessments, and ISO/IEC 27001 compliance documentation.*
 
-## ⚠️ Vulnerability Management Projects
+## 🛡️ Vulnerability Management Projects
 
 - **[Vulnerability Management Program Implementation](https://github.com/anndaviscyber/vulnerability-management-program)**
 
@@ -21,7 +21,7 @@ Explore my hands-on projects across **Governance, Risk, and Compliance (GRC)**, 
 
   *Authored repeatable remediation scripts and command-line playbooks to standardize system hardening and patch deployment across endpoints.*
 
-## 🛡️ Threat Hunting and Security Operations
+## 🎯 Threat Hunting and Security Operations
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joshmadakor0/threat-hunting-scenario-tor)** *(In Progress)*
 
@@ -29,7 +29,7 @@ Explore my hands-on projects across **Governance, Risk, and Compliance (GRC)**, 
 
 <hr/>
 
-## 🤝 Connect With Me
+## 🔗 Connect With Me
 
 [<img align="left" alt="___________ | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
 [<img align="left" alt="___________ | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
