@@ -3,7 +3,7 @@
 
 I bridge the gap between complex network operations and actionable security. With **6+ years of experience** translating technical systems into clear documentation and enterprise runbooks, I turn security frameworks and operational processes into repeatable, audit-ready solutions.
 
-Explore my hands-on projects across **Governance, Risk, and Compliance (GRC)**, **Vulnerability Management**, and **Threat Detection** below.
+Explore my hands-on projects across **Governance, Risk, and Compliance (GRC)**, **Vulnerability Management**, and **Threat Detection**.
 
 
 ## 🔐 Governance, Risk, and Compliance Projects
