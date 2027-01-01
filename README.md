@@ -1,5 +1,6 @@
-# Hello, I'm <a href="https://linkedin.com/in/ann-davis-527396210/">Ann Davis</a>! Welcome to My Project Portfolio.
-## Network Operations Technical Writer and Cybersecurity Professional
+![Welcome to My Portfolio - Ann Davis | GRC | Vulnerability Management | SecOps | Threat Hunting](./assets/welcome-banner.svg)
+
+## <a href="https://linkedin.com/in/ann-davis-527396210/">Network Operations Technical Writer and Cybersecurity Professional</a>
 
 I bridge the gap between complex network operations and actionable security. With **6+ years of experience** translating technical systems into clear documentation and enterprise runbooks, I turn security frameworks and operational processes into repeatable, audit-ready solutions.
 
