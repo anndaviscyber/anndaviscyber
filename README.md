@@ -18,9 +18,13 @@ Explore my hands-on projects across **Governance, Risk, and Compliance (GRC)**, 
 - **[Vulnerability Management Program Implementation](https://github.com/anndaviscyber/vulnerability-management-program)**
 
   *Designed a structured vulnerability lifecycle workflow—from asset discovery and risk prioritization to remediation tracking and SLA enforcement.*
-- **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
+- **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/anndaviscyber/programmatic-vulnerability-remediations)**
 
   *Authored repeatable remediation scripts and command-line playbooks to standardize system hardening and patch deployment across endpoints.*
+
+## 🛠️ DISA STIG Compliance Remediations
+- **[Programmatic DISA STIG Remediations (PowerShell)](https://github.com/anndaviscyber/vulnerability-management-program)**
+  *Enforced DISA STIG security baselines through targeted system hardening and programmatic vulnerability remediation.*
 
 ## 🎯 Threat Hunting and Security Operations
 
