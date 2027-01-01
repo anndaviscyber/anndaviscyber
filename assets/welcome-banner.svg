@@ -143,7 +143,7 @@
       <circle cx="20" cy="18" r="4.5" fill="#e11d48" opacity="0.85"/>
       <circle cx="37" cy="18" r="4.5" fill="#f5c451" opacity="0.86"/>
       <circle cx="54" cy="18" r="4.5" fill="#c084fc" opacity="0.86"/>
-      <text x="72" y="22.5" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="0" fill="#c4b5fd">ann-davis@cyber-ops</text>
+      <text x="72" y="22.5" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="0" fill="#c4b5fd">anndaviscyber secops session</text>
       <g id="status-badge" transform="translate(249 8)">
         <rect x="0" y="0" width="96" height="20" rx="5" fill="#2b091e" stroke="#be185d" stroke-opacity="0.50"/>
         <circle cx="12" cy="10" r="3" fill="#e879f9">
