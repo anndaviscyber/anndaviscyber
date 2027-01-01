@@ -8,7 +8,7 @@ Explore my hands-on projects across **Governance, Risk, and Compliance (GRC)**, 
 
 ## 🔐 Governance, Risk, and Compliance Projects
 
-- **[Project Aegis-AI: Enterprise AI Governance, Dual-Vendor TPRM & ISO 27001 Audit Lifecycle](https://github.com/joshcybertest/vulnerability-management-program)** *(In Progress)*
+- **[Project Aegis-AI: Enterprise AI Governance, Dual-Vendor TPRM & ISO 27001 Audit Lifecycle](https://github.com/anndaviscyber/vulnerability-management-program)** *(In Progress)*
 
   *End-to-end GRC simulation covering AI risk governance, third-party vendor risk assessments, and ISO/IEC 27001 compliance documentation.*
 
@@ -23,7 +23,7 @@ Explore my hands-on projects across **Governance, Risk, and Compliance (GRC)**, 
 
 ## 🎯 Threat Hunting and Security Operations
 
-- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joshmadakor0/threat-hunting-scenario-tor)** *(In Progress)*
+- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/anndaviscyber/vulnerability-management-program)** *(In Progress)*
 
   *Executed a hypothesis-driven threat hunt to detect unauthorized anonymization traffic, documenting IOCs, telemetry queries, and incident escalation steps.*
 
