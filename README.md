@@ -24,7 +24,8 @@ Explore my hands-on projects across **Governance, Risk, and Compliance (GRC)**, 
 
 ## 🛠️ DISA STIG Compliance Remediations
 - **[Programmatic DISA STIG Remediations (PowerShell)](https://github.com/anndaviscyber/vulnerability-management-program)**
-  *Enforced DISA STIG security baselines through targeted system hardening and programmatic vulnerability remediation.*
+
+   *Enforced DISA STIG security baselines through targeted system hardening and programmatic vulnerability remediation.*
 
 ## 🎯 Threat Hunting and Security Operations
 
